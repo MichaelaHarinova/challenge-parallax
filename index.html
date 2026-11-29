@@ -2,17 +2,19 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Parallax challenge</title>
+    <title>Endless Runner</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="instructions"> Move to the left(left arrow) or right(right arrow) and jump(up arrow) over monsters!</div>
+<main class="game-field" aria-label="Endless runner game">
+<div class="instructions">Move: ← → &nbsp; Jump: ↑ or Space &nbsp; Attack: F</div>
+<div class="score">Score: <span id="score">0</span></div>
 
 <div class="char">
     <div class="spritesheet"></div>
 </div>
 <div class="parallax n_01"></div>
-<div class="parallax monsters"></div>
 <div class="parallax n_02"></div>
 <div class="parallax n_03"></div>
 <div class="parallax n_04"></div>
@@ -26,6 +28,10 @@
 <div class="dragon">
     <div class="spritesheetD"></div>
 </div>
+<div id="game-over" class="game-over" hidden><h1>Game over</h1><p>Score: <span id="final-score">0</span></p><button id="restart" type="button">Play again</button></div>
+<button id="jump-button" type="button">Jump</button>
+<button id="attack-button" type="button">Attack</button>
+</main>
 <script src="js.js"></script>
 </body>
 </html>
